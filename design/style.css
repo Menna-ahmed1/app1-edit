@@ -1,0 +1,531 @@
+*{
+    padding: 0 ;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* ////////////////////////////////////header/////////////////////////////////////// */
+header{
+    height: 70px;
+    background: -webkit-linear-gradient(top , rgb(19, 18, 18) , rgb(112, 109, 109));
+    /* position: fixed; */
+}
+ 
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.header-content nav ul{
+ list-style: none;
+ display: flex;
+}
+.brand{
+    font-size: 35px;
+    color: #fff;
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.header-content nav ul li a{
+    text-decoration: none;
+    font-size: 19px;
+    padding: 10px;
+    color: #fff;
+    margin: 0 5px;
+}
+#user-info{
+    display: none;
+}
+/* //////////////////////////////////////////////////////////secion-form//////////////////////////////////////////////////////////// */
+.section-form{
+    position: absolute;
+    top: 60%;
+    left: 30%;
+    transform: translate(-50% , -50%);
+    /* background: -webkit-linear-gradient(top , rgb(146, 145, 145) , rgb(0, 0, 0)); */
+    text-align: center;
+    padding: 25px;
+    width: 45%;
+    border-radius: 30px;
+}
+.section-form form input{
+   display: block;
+   width: 80%;
+   padding: 10px;
+   margin: 5px 0;
+   outline: none;
+   caret-color: red;
+}
+.section-form h2{
+    color: black;
+    margin-right: 100px;
+}
+.section-form form input[type = "submit"]:hover{
+   opacity: 0.5;
+   cursor: pointer;
+}
+input[type = "submit"]{
+    background-color: black;
+    color: #fff;
+}
+
+.photo{
+    background: url(../image/WhatsApp\ Image\ 2025-07-28\ at\ 19.37.33_339ad0df.jpg)center ;
+    background-size: cover;
+    position: absolute;
+    top: 50%;
+    right: 0%;
+    width: 500px;
+    height: 250px;
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.container-2{
+    width: 80%;
+    margin: auto;
+    /* margin-left: 50px;  دا غلط*/
+    /* display: grid;                             دول غلط
+    grid-template-columns:  repeat(3 , 2fr);
+    grid-template-rows:  repeat(2 , 2fr);
+    gap: 100px; */
+}
+.products{
+
+    margin-top: 30px;
+    /* height: 350px;   دا غلط */
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 20px;
+    /* background-color: red; */
+
+.product-item {
+  outline: 3px solid #ddd;
+  
+
+}
+.product-item img{
+    width: 100%;
+}
+.product-desc{
+    /* padding-left: 30px; */
+    padding: min(2em , 6%);
+
+    font-size: clamp(1rem , 10vw , 1rem);
+    line-height: 35px;
+}
+.product-desc h2{
+    text-wrap: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width:95%;
+}
+
+.product-action{
+     /* padding-left: 200px;  ? */
+     padding-bottom: 10px;
+     width: 80%;
+     margin: auto;
+     padding-top: 20px;
+
+     display: flex;
+     justify-content: space-between;
+}
+i{
+    padding-left: 20px;
+    opacity: 0.5;
+    font-size: 20px;
+    &:hover{
+    color: red;
+    opacity: 1;
+    cursor: pointer;
+    }
+}
+.add-To-Cart{
+    width: 90px;
+    background-color: black;
+    color: #fff;
+    border-radius: 6px;
+    &:hover{
+     background-color: #fff;
+    color: black;
+    cursor: pointer;
+    }
+}
+
+}
+
+.cart{
+    margin: 0 25px;
+    position: relative;
+}
+.cart i{
+    font-size: 25px;
+     color: #fff;
+     cursor: pointer;
+}
+.cart .badge{
+    display: none;
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    border-radius: 50%;
+    background-color: red;
+    color: #fff;
+    text-align: center;
+}
+.viewProduct{
+    display: none;
+    position: absolute;
+    width: 170px;
+    background-color: rgb(185, 181, 181);
+    transform: translate(-40% , 22px);
+    text-align: center;
+}
+.viewProduct a{
+    display: block;
+    background-color: #141414;
+
+}
+/* ////////////////////////////////////////////////////////////////////////// */
+.container-start{
+    width: 100%;
+    height: 100vh;
+    background-color: aquamarine;
+    background: url(../image/3ث3.png)center;
+    background-size: cover;
+}
+/* ///////////////////////////////////////////////////////////////////// */
+.container-3{
+width: 100%;
+height: 70vh;
+margin:120px 0;
+background-color: black;
+}
+.container-3 img{
+    /* margin-left: 675px; دي غلط */
+    margin-left: auto; /* دي الصح*/
+    height: 70vh;
+    width: 50%;
+    display: block;
+}
+.container-3 h3{
+    color: rgb(255, 255, 255);
+    margin-top: -350px;
+    margin-left: 50px;
+    font-size: 25px;
+    word-spacing: 5px;
+}
+.container-3 p{
+    color: rgb(255, 255, 255);
+    margin-top: 50px;
+    margin-left: 50px;
+    font-size: 20px;
+    word-spacing: 5px;
+    line-height: 30px;
+}
+/* /////////////////////////////////////////////////////////////////// */
+footer{
+    width: 100%;
+    height: 50vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+}
+footer h4{
+    color: #fff;
+    padding-top: 20px;
+    /* margin-left: 50px; */
+    font-size: 25px;
+    word-spacing: 5px;
+}
+footer p{
+    color: #fff;
+    padding-top: 10px;
+    /* margin-left: 50px; */
+    font-size: 19px;
+}
+
+footer textarea{
+    width: 60%;
+    resize: none;
+}
+footer button{
+    padding: 3px;
+    background-color: #fff;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    margin-top: 5px;
+    width: 150px;
+
+}
+footer button:hover{
+    cursor: pointer;
+    color: #fff;
+    background-color: black;
+    border: 2px solid #fff;
+}
+footer h3{
+     color: #fff;
+    /* margin-top: -150px; */
+    font-size: 25px;
+    word-spacing: 5px;
+    text-align: center;
+}
+footer .footContent{
+    text-align: center;
+}
+footer .div-icon{
+    /* margin-left: 580px; داا غلط */
+    margin: auto;
+    width: 80%;
+    text-align: center;
+    color: #fff;
+    line-height: 70px;
+}
+footer i{
+   padding: 0 20px;
+   font-size: 30px;
+}
+footer i:hover{
+    cursor: pointer;
+}
+/* /////////////////////////////////////////////////////////////////// */
+.box{
+    position: relative;
+
+    #show{
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        right: 120px;
+        top: 4px;
+        display: none;
+    }
+    .eye1 , .eye2{
+         position: absolute;
+         right: 120px;
+         top: 10px;
+         font-size: 20px;
+         cursor: pointer;
+    }
+    .eye1{
+        display: none;
+    }
+    #show:checked ~ .eye1{
+       display: block;
+    }
+    #show:checked ~ .eye2{
+       display: none;
+    }
+}
+/* /////////////////////////////////media query////////////////////////////////////////////////// */
+@media(max-width: 740px){
+   header{
+    height: 70px;
+    width: 100%;
+   }
+   .header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+/* السكشن الجاي دا مش راضي يظبط عشان الديزاين بالجافا */
+/* .container-2{    
+    width: 80%;
+    height: fit-content;
+    margin-left: 10px;
+    display: grid;
+    grid-template-columns:  repeat(2 , 1fr);
+    grid-template-rows:  repeat(3 , 2fr);
+    gap: 70px;
+} */
+    /* .products{
+    width: 250px;
+    margin-top: 30px;
+    height: 330px;
+} */
+
+.products{
+    grid-template-columns: 1fr;
+}
+.product-desc{
+    padding-left: 10px;
+    padding-top: 20px;
+    font-size: 18px;
+    line-height: 25px;
+}
+.container-3{
+width: 100%;
+height: 50vh;
+margin:100px 0;
+}
+.container-3 img{
+    margin-left: 437px;
+    height: 50vh;
+    width: 45%;
+    display: block;
+}
+.container-3 h3{
+    margin-top: -270px;
+    margin-left: 40px;
+    font-size: 23px;
+    word-spacing: 3px;
+}
+.container-3 p{
+    margin-top: 30px;
+    margin-left: 40px;
+    font-size: 18px;
+    word-spacing: 2px;
+    line-height: 25px;
+}
+footer{
+    width: 100%;
+    height: 50vh;
+}
+footer h4{
+    padding-top: 50px;
+    margin-left: 30px;
+    font-size: 20px;
+    word-spacing: 3px;
+}
+footer p{
+    padding-top: 10px;
+    margin-left: 30px;
+    font-size: 19px;
+}
+footer textarea{
+    margin-top: 10px;
+    margin-left: 30px;
+    resize: none;
+}
+footer h3{
+    margin-left: 530px;
+    margin-top: -170px;
+    font-size: 22px;
+    word-spacing: 3px;
+}
+footer .div-icon{
+    margin-left: 500px;
+    margin-top: 30px;
+}
+footer i{
+   padding: 10 10px;
+   font-size: 25px;
+}
+
+}
+/* ///////////////////////// */
+@media(max-width: 550px){
+  header{
+    height: 50px;
+    width: 100%;
+   }
+   .header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+}
+.brand{
+    font-size: 25px;
+}
+.header-content nav ul li a{
+    font-size: 18px;
+    padding: 5px;
+}
+.container-start{
+    width: 100%;
+    height: 70vh;
+}
+/* السكشن الجاي دا مش راضي يظبط عشان الديزاين بالجافا */
+/* .container-2{    
+    width: 80%;
+    height: fit-content;
+    margin-left: 5px;
+    display: grid;
+    grid-template-columns:  repeat(1 , 2fr);
+    grid-template-rows:  repeat(6 , 2fr);
+    gap: 50px;
+}
+    .products{
+    width: 220px;
+    margin-top: 30px;
+    height: 300px;
+} */
+.product-desc{
+    padding-left: 5px;
+    padding-top: 20px;
+    font-size: 16px;
+    line-height: 23px;
+     
+}
+
+.container-3{
+width: 100%;
+height: 50vh;
+margin:100px 0;
+}
+.container-3 img{
+    margin-left: auto;
+    height: 50vh;
+    width: 40%;
+    display: block;
+}
+.container-3 h3{
+    margin-top: -230px;
+    margin-left: 20px;
+    font-size: 20px;
+    word-spacing: 2px;
+}
+.container-3 p{
+    margin-top: 50px;
+    margin-left: 20px;
+    font-size: 15px;
+    word-spacing: 1px;
+    line-height: 20px;
+}
+footer{
+    width: 100%;
+    height: 70vh;
+}
+footer h4{
+    padding-top: 50px;
+    margin-left: 30px;
+    font-size: 20px;
+    word-spacing: 3px;
+}
+footer p{
+    padding-top: 10px;
+    margin-left: 30px;
+    font-size: 19px;
+}
+footer textarea{
+    margin-top: 20px;
+    margin-left: 30px;
+    resize: none;
+}
+footer h3{
+    margin-left: 30px;
+    margin-top: 40px;
+    font-size: 20px;
+    word-spacing: 3px;
+}
+footer .div-icon{
+    margin-left: 30px;
+    margin-top: 20px;
+}
+footer i{
+   padding: 10 10px;
+   font-size: 25px;
+}
+
+}
